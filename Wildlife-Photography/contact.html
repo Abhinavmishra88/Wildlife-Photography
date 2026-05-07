@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+        <header>
+          <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 border-bottom">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#"><img src="logo.jpg" width="150px" height="50px"></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5 text-center">
+                  <li class="nav-item">
+                    <a class="nav-link active text-primary" aria-current="page" href="main.html">HOME</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="signup.html">SERVICES</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="about.html">ABOUT US</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="contact.html">CONTACT</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                      aria-expanded="false">
+                      Catogries
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="categories.html">Catogries</a></li>
+                      <li><a class="dropdown-item" href="mammals.html">mammals</a></li>
+                      <li><a class="dropdown-item" href="critically_endangered.html">critically endangered animals</a></li>
+                      <li><a class="dropdown-item" href="rare.html">rare Species</a></li>
+                      <li><a class="dropdown-item" href="amphibians.html">Amphibians</a></li>
+                      <li><a class="dropdown-item" href="extinct.html">Extinct in the wild</a></li>
+                      <li><a class="dropdown-item" href="threatened.html">Threatened Species</a></li>
+                      <li><a class="dropdown-item" href="Annelids.html">Annelids</a></li>
+                      <li><a class="dropdown-item" href="crustaceans.html">crustaceans</a></li>
+                      <li><a class="dropdown-item" href="invertebrates.html">Invertebrates</a></li>
+                    </ul>
+                  </li>
+      
+                </ul>
+                <form class="d-flex">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                  <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+              </div>
+            </div>
+          </nav>
+        </header>
+    <div class="container">
+        <div class=" text-center mt-5 ">
+
+            <h1> Contact</h1>
+
+
+        </div>
+
+
+        <div class="row ">
+            <div class="col-lg-7 mx-auto">
+                <div class="card mt-2 mx-auto p-4 "  style="background-color: rgb(188, 231, 217)">
+                    <div class="card-body " style="background-color: rgb(188, 231, 217);">
+
+                        <div class="container">
+                            <form id="contact-form" role="form">
+
+
+
+                                <div class="controls">
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label for="form_name">Firstname *</label>
+                                                <input id="form_name" type="text" name="name" class="form-control"
+                                                    placeholder="Please enter your firstname *" required="required" onblur="validatefirstname()">
+                                                    <p id="FirstnameError" style="color: red;"></p>
+
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label for="form_lastname">Lastname *</label>
+                                                <input id="form_lastname" type="text" name="surname"
+                                                    class="form-control" placeholder="Please enter your lastname *"
+                                                    required="required"onblur="validateLastname()" >
+                                                    <p id="LastnameError" style="color: red;"></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label for="form_email">Email *</label>
+                                                <input id="form_email" type="email" name="email" class="form-control"
+                                                    placeholder="Please enter your email *" required="required"
+                                                    onblur="validateEmail()"">
+                                                    <p id="emailError" style="color: red;"></p>
+
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label for="form_need">Please specify your need *</label>
+                                                <select id="form_need" name="need" class="form-control"
+                                                    required="required" data-error="Please specify your need.">
+                                                    <option value="" selected disabled>--Select Your Issue--</option>
+                                                    <option>wedsite is not responding</option>
+                                                    <option>photos is visible</option>
+                                                    <option>any worg information about animals</option>
+                                                    <option>Other</option>
+                                                </select>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <div class="form-group">
+                                                <label for="form_message">Message *</label>
+                                                <textarea id="form_message" name="message" class="form-control"
+                                                    placeholder="Write your message here." rows="4" required="required"
+                                                    data-error="Please, leave us a message."></textarea>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="col-md-12">
+
+                                            <input type="submit" class="btn btn-success btn-send  pt-2 btn-block " value="Send Message">
+
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <script>
+      function validatefirstname() {
+          var form_nameInput = document.getElementById("form_name");
+          var FirstnameError = document.getElementById("FirstnameError");
+          var form_name = form_nameInput.value;
+
+          if (form_name.length < 3) {
+            FirstnameError.textContent = "First name must be at least 3 characters long";
+          } else {
+            FirstnameError.textContent = "";
+          }
+      }
+      function validateLastname() {
+          var form_nameInput = document.getElementById("form_lastname");
+          var LastnameError = document.getElementById("LastnameError");
+          var form_lastname = form_nameInput.value;
+
+          if (form_lastname.length < 3) {
+            LastnameError.textContent = "last name must be at least 3 characters long";
+          } else {
+           LastnameError.textContent = "";
+          }
+      }
+
+
+      function validateEmail() {
+          var form_emailInput = document.getElementById("form_email");
+          var emailError = document.getElementById("emailError");
+          var form_email = form_emailInput.value;
+
+          if (!/^\w+([\.-]?\w+)*@gmail\.com$/.test(form_email)) {
+              emailError.textContent = "Invalid Gmail address";
+          } else {
+              emailError.textContent = "";
+          }
+      }
+      </script>
+</body>
+</html>

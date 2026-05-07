@@ -1,0 +1,132 @@
+
+<header>
+<nav class="navbar navbar-expand-lg navbar-light bg-white px-4 border-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="logo.jpg" width="150px" height="50px"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5 text-center">
+        <li class="nav-item">
+          <a class="nav-link active text-primary" aria-current="page" href="main.html">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Services.html">SERVICES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">ABOUT US</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">CONTACT</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Catogries
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="categories.html">Catogries</a></li>
+            <li><a class="dropdown-item" href="mammals.html">mammals</a></li>
+            <li><a class="dropdown-item" href="critically_endangered.html">critically endangered animals</a></li>
+            <li><a class="dropdown-item" href="rare.html">rare Species</a></li>
+            <li><a class="dropdown-item" href="amphibians.html">Amphibians</a></li>
+            <li><a class="dropdown-item" href="Extinct.html">Extinct in the wild</a></li>
+            <li><a class="dropdown-item" href="threatened.html">Threatened Species</a></li>
+            <li><a class="dropdown-item" href="Annelids.html">Annelids</a></li>
+            <li><a class="dropdown-item" href="crustaceans.html">crustaceans</a></li>         
+                   <li><a class="dropdown-item" href="invertebrates.html">Invertebrates</a></li>
+
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+</header>
+
+
+
+h1{
+    padding-top: 2rem;
+    padding-left: 5rem;
+}
+.logo{
+
+
+    padding-left: 30rem;
+}
+p{
+    padding-top: 2rem;
+    padding-left :3rem; 
+    font-size: 1.5rem;
+}
+.icon{
+    display: flex;
+}
+
+svg{
+  margin: 10vh 1vw 1vh 6vw;
+
+}
+.card-group{
+    margin: 0 0 0 0;
+   
+}
+.card{
+    margin: 3%;
+   
+    
+
+}
+
+.card p{
+    font-family:'Poppins', sans-serif;
+    font-size: small;
+}
+
+.container1 a img{
+    width: 23vw;
+    height: 20vw;
+    margin: 1vh .1vw;
+    border: 2ps solid white;
+    border-radius: 33px;
+    box-shadow: 10px 10px 10px black;
+}
+
+
+.container1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #e6e3e3;
+    
+    
+}
+@media only screen and (max-width: 952px) {
+    .container1 a img{
+        width: 30vw;
+    }
+}
+@media only screen and (max-width: 775px) {
+    .container1 a img{
+        width: 40vw;
+    }
+}
+@media only screen and (max-width: 400px) {
+    .container1 a img{
+        width: 100vw;
+        height: auto;
+    }
+}
+/* @media only screen and (max-width: 200px) {
+    .container1 a img{
+        width: 100vw;
+    }
+} */
